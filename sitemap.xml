@@ -1,71 +1,219 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://csknozdgn.github.io/</loc></url>
-  <url><loc>https://csknozdgn.github.io/hakkinda</loc></url>
-  <url><loc>https://csknozdgn.github.io/uzmanlik</loc></url>
-  <url><loc>https://csknozdgn.github.io/egitim</loc></url>
-  <url><loc>https://csknozdgn.github.io/tezler</loc></url>
-  <url><loc>https://csknozdgn.github.io/profiller</loc></url>
-  <url><loc>https://csknozdgn.github.io/haberler</loc></url>
-  <url><loc>https://csknozdgn.github.io/enindex</loc></url>
-  <url><loc>https://csknozdgn.github.io/enhakkinda</loc></url>
-  <url><loc>https://csknozdgn.github.io/enuzmanlik</loc></url>
-  <url><loc>https://csknozdgn.github.io/enegitim</loc></url>
-  <url><loc>https://csknozdgn.github.io/entezler</loc></url>
-  <url><loc>https://csknozdgn.github.io/enprofiller</loc></url>
-  <url><loc>https://csknozdgn.github.io/enhaberler</loc></url>
-  <url><loc>https://csknozdgn.github.io/surec-gelistirme-muduru-nedir</loc></url>
-  <url><loc>https://csknozdgn.github.io/surec-gelistirme-muduru-olmak-icin-gerekenler</loc></url>
-  <url><loc>https://csknozdgn.github.io/surec-haritalama-nasil-yapilir</loc></url>
-  <url><loc>https://csknozdgn.github.io/is-akisi-optimizasyonu-operasyonel-verimlilik</loc></url>
-  <url><loc>https://csknozdgn.github.io/surec-analizinde-veri-kullanimi-metrikler</loc></url>
-  <url><loc>https://csknozdgn.github.io/surec-gelistirme-muduru-ile-kalite-muduru-farki</loc></url>
-  <url><loc>https://csknozdgn.github.io/ust-yonetime-surec-performans-raporu</loc></url>
-  <url><loc>https://csknozdgn.github.io/surec-gelistirmede-erp-ve-veri-analiz-araclari</loc></url>
-  <url><loc>https://csknozdgn.github.io/organizasyon-gelistirme-muduru-ve-direktoru-farki</loc></url>
-  <url><loc>https://csknozdgn.github.io/organizasyon-yapisi-nasil-tasarlanir</loc></url>
-  <url><loc>https://csknozdgn.github.io/performans-degerlendirme-sistemleri-karsilastirma</loc></url>
-  <url><loc>https://csknozdgn.github.io/yetenek-yonetimi-stratejisi-nasil-olusturulur</loc></url>
-  <url><loc>https://csknozdgn.github.io/organizasyonel-gelisim-ve-insan-kaynaklari-rol-dagilimi</loc></url>
-  <url><loc>https://csknozdgn.github.io/organizasyonel-gelisim-muduru-nedir</loc></url>
-  <url><loc>https://csknozdgn.github.io/degisim-yonetimi-calisan-direncini-azaltma</loc></url>
-  <url><loc>https://csknozdgn.github.io/dijital-donusum-muduru-nedir</loc></url>
-  <url><loc>https://csknozdgn.github.io/dijital-cozumler-muduru-ne-yapar</loc></url>
-  <url><loc>https://csknozdgn.github.io/yapay-zeka-donusumu-nedir</loc></url>
-  <url><loc>https://csknozdgn.github.io/kurumsal-yapay-zeka-nedir</loc></url>
-  <url><loc>https://csknozdgn.github.io/sirketlerde-yapay-zeka-entegrasyonu</loc></url>
-  <url><loc>https://csknozdgn.github.io/dijital-donusum-nedir</loc></url>
-  <url><loc>https://csknozdgn.github.io/turkiye-yapay-zeka-eylem-plani-2026-2030</loc></url>
-  <url><loc>https://csknozdgn.github.io/yapay-zeka-hangi-alanlarda-kullanilir</loc></url>
-  <url><loc>https://csknozdgn.github.io/yapay-zeka-ile-stratejik-karar-alma</loc></url>
-  <url><loc>https://csknozdgn.github.io/kobiler-icin-dijital-donusum</loc></url>
-  <url><loc>https://csknozdgn.github.io/kurumsal-donusum-nedir</loc></url>
-  <url><loc>https://csknozdgn.github.io/online-egitimin-personel-performansina-etkisi</loc></url>
-  <url><loc>https://csknozdgn.github.io/what-is-a-process-improvement-manager</loc></url>
-  <url><loc>https://csknozdgn.github.io/how-to-become-a-process-improvement-manager</loc></url>
-  <url><loc>https://csknozdgn.github.io/how-to-do-process-mapping</loc></url>
-  <url><loc>https://csknozdgn.github.io/workflow-optimization-operational-efficiency</loc></url>
-  <url><loc>https://csknozdgn.github.io/data-in-process-analysis-key-metrics</loc></url>
-  <url><loc>https://csknozdgn.github.io/process-improvement-manager-vs-quality-manager</loc></url>
-  <url><loc>https://csknozdgn.github.io/process-performance-report-for-senior-management</loc></url>
-  <url><loc>https://csknozdgn.github.io/role-of-erp-and-data-analysis-tools-in-process-improvement</loc></url>
-  <url><loc>https://csknozdgn.github.io/organization-development-manager-vs-organization-director</loc></url>
-  <url><loc>https://csknozdgn.github.io/how-to-design-an-organizational-structure</loc></url>
-  <url><loc>https://csknozdgn.github.io/performance-appraisal-systems-comparison</loc></url>
-  <url><loc>https://csknozdgn.github.io/how-to-build-a-talent-management-strategy</loc></url>
-  <url><loc>https://csknozdgn.github.io/organizational-development-and-hr-role-split</loc></url>
-  <url><loc>https://csknozdgn.github.io/what-is-an-organizational-development-manager</loc></url>
-  <url><loc>https://csknozdgn.github.io/change-management-reducing-employee-resistance</loc></url>
-  <url><loc>https://csknozdgn.github.io/what-is-a-digital-transformation-manager</loc></url>
-  <url><loc>https://csknozdgn.github.io/what-does-a-digital-solutions-manager-do</loc></url>
-  <url><loc>https://csknozdgn.github.io/what-is-ai-transformation</loc></url>
-  <url><loc>https://csknozdgn.github.io/what-is-enterprise-ai</loc></url>
-  <url><loc>https://csknozdgn.github.io/ai-integration-in-companies-7-step-roadmap</loc></url>
-  <url><loc>https://csknozdgn.github.io/what-is-digital-transformation</loc></url>
-  <url><loc>https://csknozdgn.github.io/turkiye-ai-action-plan-2026-2030</loc></url>
-  <url><loc>https://csknozdgn.github.io/where-is-ai-used-by-sector</loc></url>
-  <url><loc>https://csknozdgn.github.io/strategic-decision-making-with-ai</loc></url>
-  <url><loc>https://csknozdgn.github.io/digital-transformation-for-smes</loc></url>
-  <url><loc>https://csknozdgn.github.io/what-is-corporate-transformation</loc></url>
-  <url><loc>https://csknozdgn.github.io/online-training-and-employee-performance</loc></url>
+<?xml version="1.0" encoding="UTF-8"?> 
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"> 
+<url>
+  <loc>http://csknozdgn.github.io/</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/hakkinda</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/uzmanlik</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/egitim</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/tezler</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/profiller</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/haberler</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/enindex</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/tezler#thesis-960236</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/tezler#thesis-823236</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/enhakkinda</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/enuzmanlik</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/enegitim</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/entezler</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/enprofiller</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/enhaberler</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/surec-gelistirme-muduru-nedir</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/surec-gelistirme-muduru-olmak-icin-gerekenler</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/surec-haritalama-nasil-yapilir</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/is-akisi-optimizasyonu-operasyonel-verimlilik</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/surec-analizinde-veri-kullanimi-metrikler</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/surec-gelistirme-muduru-ile-kalite-muduru-farki</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/ust-yonetime-surec-performans-raporu</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/surec-gelistirmede-erp-ve-veri-analiz-araclari</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/organizasyon-gelistirme-muduru-ve-direktoru-farki</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/organizasyon-yapisi-nasil-tasarlanir</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/performans-degerlendirme-sistemleri-karsilastirma</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/yetenek-yonetimi-stratejisi-nasil-olusturulur</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/organizasyonel-gelisim-ve-insan-kaynaklari-rol-dagilimi</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/organizasyonel-gelisim-muduru-nedir</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/degisim-yonetimi-calisan-direncini-azaltma</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/dijital-donusum-muduru-nedir</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/dijital-cozumler-muduru-ne-yapar</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/yapay-zeka-donusumu-nedir</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/kurumsal-yapay-zeka-nedir</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/sirketlerde-yapay-zeka-entegrasyonu</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/dijital-donusum-nedir</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/turkiye-yapay-zeka-eylem-plani-2026-2030</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/yapay-zeka-hangi-alanlarda-kullanilir</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/yapay-zeka-ile-stratejik-karar-alma</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/kobiler-icin-dijital-donusum</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/kurumsal-donusum-nedir</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/online-egitimin-personel-performansina-etkisi</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/entezler#thesis-960236</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/entezler#thesis-823236</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/what-is-a-process-improvement-manager</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/how-to-become-a-process-improvement-manager</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/how-to-do-process-mapping</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/workflow-optimization-operational-efficiency</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/data-in-process-analysis-key-metrics</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/process-improvement-manager-vs-quality-manager</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/process-performance-report-for-senior-management</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/role-of-erp-and-data-analysis-tools-in-process-improvement</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/organization-development-manager-vs-organization-director</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/how-to-design-an-organizational-structure</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/performance-appraisal-systems-comparison</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/how-to-build-a-talent-management-strategy</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/organizational-development-and-hr-role-split</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/what-is-an-organizational-development-manager</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/change-management-reducing-employee-resistance</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/what-is-a-digital-transformation-manager</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/what-does-a-digital-solutions-manager-do</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/what-is-ai-transformation</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/what-is-enterprise-ai</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/ai-integration-in-companies-7-step-roadmap</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/what-is-digital-transformation</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/turkiye-ai-action-plan-2026-2030</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/where-is-ai-used-by-sector</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/strategic-decision-making-with-ai</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/digital-transformation-for-smes</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/what-is-corporate-transformation</loc>
+</url>
+<url>
+  <loc>http://csknozdgn.github.io/online-training-and-employee-performance</loc>
+</url>
 </urlset>
