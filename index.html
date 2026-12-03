@@ -411,9 +411,13 @@ var $=function(s){return document.querySelector(s)},$$=function(s){return Array.
 var RM=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // 1. Scroll progress bar & nav shadow
-var prog=$('#progress'),nav=$('#nav'),tick=false;
-function onScroll(){if(tick)return;tick=true;requestAnimationFrame(function(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;if(prog)prog.style.transform='scaleX('+(m>0?(h.scrollTop||document.body.scrollTop)/m:0)+')';if(nav)nav.classList.toggle('scrolled',(window.scrollY||document.body.scrollTop)>8);tick=false;});}
-window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+var prog=$('#progress'),nav=$('#nav'),tick=false,maxScroll=0;
+// Geometri okumaları yalnızca düzen tamamlandıktan sonra (ResizeObserver) yapılır; scroll sırasında yeniden düzenleme tetiklenmez.
+function measure(){var h=document.documentElement;maxScroll=h.scrollHeight-h.clientHeight;onScroll();}
+function onScroll(){if(tick)return;tick=true;requestAnimationFrame(function(){var y=window.scrollY||0;if(prog)prog.style.transform='scaleX('+(maxScroll>0?Math.min(y/maxScroll,1):0)+')';if(nav)nav.classList.toggle('scrolled',y>8);tick=false;});}
+window.addEventListener('scroll',onScroll,{passive:true});
+if('ResizeObserver' in window){new ResizeObserver(measure).observe(document.documentElement);}
+else{window.addEventListener('load',measure);window.addEventListener('resize',measure);}
 
 // 2. Mobile menu
 var mb=$('#menuBtn'),nl=$('#navlinks');
