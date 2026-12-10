@@ -4,6 +4,40 @@
 <meta charset="UTF-8">
 <meta name="google-site-verification" content="AJRfYhnR1T-U5fQ7NVF46sIjNCY5EeKwaZ3dh73Rg8o" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* Ülkeye göre dil: Türkiye -> Türkçe (/), diğer ülkeler -> İngilizce (/enindex). Manuel dil seçimi saklanır ve otomatik yönlendirmeyi kapatır. */
+(function(){
+  var PAGE='tr',TR_URL='/',EN_URL='/enindex',KEY='site-lang',CKEY='site-country',de=document.documentElement;
+  var ls={get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-setlang]');if(a)ls.set(KEY,a.getAttribute('data-setlang'))},true);
+  if(/bot|crawl|spider|slurp|google|bing|yandex|duckduck|baidu|facebookexternalhit|lighthouse|headless|preview/i.test(navigator.userAgent||''))return;
+  if(ls.get(KEY))return;
+  var done=false;
+  function go(country){
+    if(done)return;done=true;de.classList.remove('geo-wait');
+    var want=(country==='TR')?'tr':'en';
+    if(want!==PAGE){location.replace((want==='tr'?TR_URL:EN_URL)+location.search+location.hash)}
+  }
+  function fallback(){
+    var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
+    if(tz==='Europe/Istanbul'||tz==='Asia/Istanbul')return go('TR');
+    var l=(navigator.language||'').toLowerCase();
+    go(l.indexOf('tr')===0?'TR':'XX');
+  }
+  var cached=ls.get(CKEY);
+  if(cached)return go(cached);
+  de.classList.add('geo-wait');
+  var guard=setTimeout(function(){if(!done)fallback()},2500);
+  try{
+    var ctl=window.AbortController?new AbortController():null;
+    fetch('https://api.country.is/',{cache:'no-store',signal:ctl?ctl.signal:undefined})
+      .then(function(r){return r.json()})
+      .then(function(d){clearTimeout(guard);if(d&&d.country){ls.set(CKEY,d.country);go(d.country)}else fallback()})
+      .catch(function(){clearTimeout(guard);fallback()});
+  }catch(e){clearTimeout(guard);fallback()}
+})();
+</script>
+<style>html.geo-wait body{visibility:hidden}</style>
 <title>Üst Düzey Yönetici : Yapay Zeka ve Dijital Dönüşüm</title>
 <meta name="description" content="Üst düzey yönetici olarak yapay zeka, dijital dönüşüm ve kurumsal dönüşümde stratejik yönetim yaklaşımı. Uzmanlık alanlarını, eğitimi ve tezleri inceleyin.">
 <meta name="author" content="Coşkun Özdoğan">
@@ -334,7 +368,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 46px;margin-top:30px}.foo
       <li><a href="/tezler">Tezler</a></li>
       <li><a href="/profiller">Profiller</a></li>
       <li><a href="/haberler">Haberler</a></li>
-      <li class="lang-li"><a class="lang" href="/enindex" hreflang="en-US" lang="en" title="Switch to English (US)" aria-label="Switch to English (US)">EN</a></li>
+      <li class="lang-li"><a class="lang" data-setlang="en" href="/enindex" hreflang="en-US" lang="en" title="Switch to English (US)" aria-label="Switch to English (US)">EN</a></li>
       <li class="nav-cta"><a class="btn primary small" href="https://www.linkedin.com/in/csknozdgn" target="_blank" rel="me noopener">LinkedIn ↗</a></li>
     </ul>
   </div>
@@ -401,7 +435,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 46px;margin-top:30px}.foo
   </section>
 </main>
 
-<footer><div class="wrap foot"><nav class="foot-nav" aria-label="Alt menü"><a href="/">Ana Sayfa</a><a href="/hakkinda">Hakkında</a><a href="/uzmanlik">Uzmanlık</a><a href="/egitim">Eğitim</a><a href="/tezler">Tezler</a><a href="/profiller">Profiller</a><a href="/haberler">Haberler</a><a href="/enindex" hreflang="en-US" lang="en">English</a></nav><p><strong>Coşkun Özdoğan</strong> · Yapay Zeka Mühendisi © <span id="yil">2026</span></p><button class="btn ghost small" id="toTop" type="button">Başa Dön ↑</button></div></footer>
+<footer><div class="wrap foot"><nav class="foot-nav" aria-label="Alt menü"><a href="/">Ana Sayfa</a><a href="/hakkinda">Hakkında</a><a href="/uzmanlik">Uzmanlık</a><a href="/egitim">Eğitim</a><a href="/tezler">Tezler</a><a href="/profiller">Profiller</a><a href="/haberler">Haberler</a><a href="/enindex" data-setlang="en" hreflang="en-US" lang="en">English</a></nav><p><strong>Coşkun Özdoğan</strong> · Yapay Zeka Mühendisi © <span id="yil">2026</span></p><button class="btn ghost small" id="toTop" type="button">Başa Dön ↑</button></div></footer>
 </div>
 
 <div id="toast" role="status" aria-live="polite"></div>

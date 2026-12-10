@@ -4,6 +4,40 @@
 <meta charset="UTF-8">
 <meta name="google-site-verification" content="AJRfYhnR1T-U5fQ7NVF46sIjNCY5EeKwaZ3dh73Rg8o" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* Country-based language: Turkey -> Turkish (/), all other countries -> English (/enindex). A manual language choice is saved and disables auto-redirect. */
+(function(){
+  var PAGE='en',TR_URL='/',EN_URL='/enindex',KEY='site-lang',CKEY='site-country',de=document.documentElement;
+  var ls={get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-setlang]');if(a)ls.set(KEY,a.getAttribute('data-setlang'))},true);
+  if(/bot|crawl|spider|slurp|google|bing|yandex|duckduck|baidu|facebookexternalhit|lighthouse|headless|preview/i.test(navigator.userAgent||''))return;
+  if(ls.get(KEY))return;
+  var done=false;
+  function go(country){
+    if(done)return;done=true;de.classList.remove('geo-wait');
+    var want=(country==='TR')?'tr':'en';
+    if(want!==PAGE){location.replace((want==='tr'?TR_URL:EN_URL)+location.search+location.hash)}
+  }
+  function fallback(){
+    var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
+    if(tz==='Europe/Istanbul'||tz==='Asia/Istanbul')return go('TR');
+    var l=(navigator.language||'').toLowerCase();
+    go(l.indexOf('tr')===0?'TR':'XX');
+  }
+  var cached=ls.get(CKEY);
+  if(cached)return go(cached);
+  de.classList.add('geo-wait');
+  var guard=setTimeout(function(){if(!done)fallback()},2500);
+  try{
+    var ctl=window.AbortController?new AbortController():null;
+    fetch('https://api.country.is/',{cache:'no-store',signal:ctl?ctl.signal:undefined})
+      .then(function(r){return r.json()})
+      .then(function(d){clearTimeout(guard);if(d&&d.country){ls.set(CKEY,d.country);go(d.country)}else fallback()})
+      .catch(function(){clearTimeout(guard);fallback()});
+  }catch(e){clearTimeout(guard);fallback()}
+})();
+</script>
+<style>html.geo-wait body{visibility:hidden}</style>
 <title>Senior Executive : AI and Digital Transformation</title>
 <meta name="description" content="Senior executive in AI, digital transformation and corporate transformation, with an international strategic management approach. See expertise and theses.">
 <meta name="author" content="Coşkun Özdoğan">
@@ -328,7 +362,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 46px;margin-top:30px}.foo
       <li><a href="/entezler">Theses</a></li>
       <li><a href="/enprofiller">Profiles</a></li>
       <li><a href="/enhaberler">News</a></li>
-      <li class="lang-li"><a class="lang" href="/" hreflang="tr" lang="tr" title="Türkçe'ye geç" aria-label="Türkçe'ye geç">TR</a></li>
+      <li class="lang-li"><a class="lang" data-setlang="tr" href="/" hreflang="tr" lang="tr" title="Türkçe'ye geç" aria-label="Türkçe'ye geç">TR</a></li>
       <li class="nav-cta"><a class="btn primary small" href="https://www.linkedin.com/in/csknozdgn" target="_blank" rel="me noopener">LinkedIn ↗</a></li>
     </ul>
   </div>
@@ -393,7 +427,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 46px;margin-top:30px}.foo
   </section>
 </main>
 
-<footer><div class="wrap foot"><nav class="foot-nav" aria-label="Footer menu"><a href="/enindex">Home</a><a href="/enhakkinda">About</a><a href="/enuzmanlik">Expertise</a><a href="/enegitim">Education</a><a href="/entezler">Theses</a><a href="/enprofiller">Profiles</a><a href="/enhaberler">News</a><a href="/" hreflang="tr" lang="tr">Türkçe</a></nav><p><strong>Coşkun Özdoğan</strong> · Artificial Intelligence Engineer © <span id="yil">2026</span></p><button class="btn ghost small" id="toTop" type="button">Back to Top ↑</button></div></footer>
+<footer><div class="wrap foot"><nav class="foot-nav" aria-label="Footer menu"><a href="/enindex">Home</a><a href="/enhakkinda">About</a><a href="/enuzmanlik">Expertise</a><a href="/enegitim">Education</a><a href="/entezler">Theses</a><a href="/enprofiller">Profiles</a><a href="/enhaberler">News</a><a href="/" data-setlang="tr" hreflang="tr" lang="tr">Türkçe</a></nav><p><strong>Coşkun Özdoğan</strong> · Artificial Intelligence Engineer © <span id="yil">2026</span></p><button class="btn ghost small" id="toTop" type="button">Back to Top ↑</button></div></footer>
 </div>
 
 <div id="toast" role="status" aria-live="polite"></div>
