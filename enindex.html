@@ -7,8 +7,10 @@
 <script>
 /* Country-based language: Turkey -> Turkish (/), all other countries -> English (/enindex). A manual language choice is saved and disables auto-redirect. */
 (function(){
-  var PAGE='en',TR_URL='/',EN_URL='/enindex',KEY='site-lang',CKEY='site-country',de=document.documentElement;
-  var ls={get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+  var PAGE='en',TR_URL='/',EN_URL='/enindex',KEY='site-lang',CKEY='site-geo',TTL=5*60*1000,de=document.documentElement;
+  var ls={get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}},del:function(k){try{localStorage.removeItem(k)}catch(e){}}};
+  var ss={get:function(k){try{return sessionStorage.getItem(k)}catch(e){return null}},set:function(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}};
+  ls.del('site-country'); // eski sürümden kalan kalıcı ülke önbelleğini temizle
   document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-setlang]');if(a)ls.set(KEY,a.getAttribute('data-setlang'))},true);
   if(/bot|crawl|spider|slurp|google|bing|yandex|duckduck|baidu|facebookexternalhit|lighthouse|headless|preview/i.test(navigator.userAgent||''))return;
   if(ls.get(KEY))return;
@@ -24,17 +26,26 @@
     var l=(navigator.language||'').toLowerCase();
     go(l.indexOf('tr')===0?'TR':'XX');
   }
-  var cached=ls.get(CKEY);
-  if(cached)return go(cached);
+  // Önbellek yalnızca bu sekme oturumunda ve 5 dk geçerli (VPN/IP değişimi hemen algılansın)
+  try{var c=JSON.parse(ss.get(CKEY)||'null');if(c&&c.c&&Date.now()-c.t<TTL)return go(c.c)}catch(e){}
   de.classList.add('geo-wait');
-  var guard=setTimeout(function(){if(!done)fallback()},2500);
-  try{
-    var ctl=window.AbortController?new AbortController():null;
-    fetch('https://api.country.is/',{cache:'no-store',signal:ctl?ctl.signal:undefined})
-      .then(function(r){return r.json()})
-      .then(function(d){clearTimeout(guard);if(d&&d.country){ls.set(CKEY,d.country);go(d.country)}else fallback()})
-      .catch(function(){clearTimeout(guard);fallback()});
-  }catch(e){clearTimeout(guard);fallback()}
+  var guard=setTimeout(function(){if(!done)fallback()},4000);
+  var providers=[
+    ['https://api.country.is/',function(d){return d&&d.country}],
+    ['https://get.geojs.io/v1/ip/country.json',function(d){return d&&d.country}],
+    ['https://ipwho.is/',function(d){return d&&d.country_code}]
+  ];
+  function tryNext(i){
+    if(done)return;
+    if(i>=providers.length){clearTimeout(guard);return fallback()}
+    var p=providers[i];
+    fetch(p[0],{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
+      var cc=p[1](d);
+      if(cc&&/^[A-Za-z]{2}$/.test(cc)){cc=cc.toUpperCase();clearTimeout(guard);ss.set(CKEY,JSON.stringify({c:cc,t:Date.now()}));go(cc)}
+      else tryNext(i+1);
+    }).catch(function(){tryNext(i+1)});
+  }
+  try{tryNext(0)}catch(e){clearTimeout(guard);fallback()}
 })();
 </script>
 <style>html.geo-wait body{visibility:hidden}</style>
