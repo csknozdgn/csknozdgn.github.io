@@ -1,4 +1,47 @@
+# robots.txt – csknozdgn.github.io
+# Amaç: arama motorlarının ve yapay zekâ asistanlarının tüm herkese açık sayfaları taramasına izin vermek.
+
 User-agent: *
+Allow: /
+
+# --- Arama / cevap üretimi için sayfa getiren botlar (görünürlük için açık kalmalı) ---
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# --- Model eğitimi için içerik toplayan botlar ---
+# Bunlara izin vermek, adınızın modellerin eğitim verisinde yer alma ihtimalini artırır.
+# İçeriğinizin eğitimde kullanılmasını istemiyorsanız ilgili satırları "Disallow: /" yapın.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://csknozdgn.github.io/sitemap.xml
